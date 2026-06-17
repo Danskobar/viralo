@@ -1,0 +1,53 @@
+:root {
+  --gold: #C9A84C;
+  --gold-light: #E8C96A;
+  --black: #080808;
+  --black-2: #111111;
+  --black-3: #1a1a1a;
+  --white: #f5f0e8;
+  --white-dim: rgba(245, 240, 232, 0.6);
+  --white-faint: rgba(245, 240, 232, 0.08);
+  --border: rgba(201, 168, 76, 0.2);
+  --border-faint: rgba(245, 240, 232, 0.08);
+  --font-display: 'Georgia', 'Times New Roman', serif;
+  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: var(--font-body);
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input {
+  font-family: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--black);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 168, 76, 0.3);
+  border-radius: 3px;
+}
